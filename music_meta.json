@@ -262,7 +262,8 @@
       "albumId": "rayman-legends",
       "uploader": "Sezar",
       "ts": 1796490653989,
-      "noAlbumCover": true
+      "cover": "cover_song_1796490742418.jpg",
+      "coverTs": 1796490744657
     }
   },
   "albums": {
