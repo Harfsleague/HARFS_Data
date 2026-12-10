@@ -216,12 +216,6 @@
         "uid": "59123de9",
         "card": "no",
         "active": false
-      },
-      {
-        "uid": "e1139769",
-        "card": "cnyqn1uld",
-        "active": true,
-        "at": 1796927486667
       }
     ]
   },
@@ -231,6 +225,15 @@
     ]
   },
   "log": [
+    {
+      "ts": 1796928725375,
+      "type": "used",
+      "team": "Yellow",
+      "card": "cnyqn1uld",
+      "name": "Boost Player",
+      "game": "L:r6m2",
+      "note": ""
+    },
     {
       "ts": 1795721150538,
       "type": "used",
@@ -745,6 +748,21 @@
       "stage": "league",
       "ts": 1796927467012,
       "home": null,
+      "away": null
+    },
+    "L:8:1792072105481:r6m2": {
+      "stage": "league",
+      "ts": 1796928725375,
+      "home": {
+        "team": "Yellow",
+        "cards": [
+          {
+            "card": "cnyqn1uld",
+            "name": "Boost Player",
+            "cancelled": false
+          }
+        ]
+      },
       "away": null
     }
   },
