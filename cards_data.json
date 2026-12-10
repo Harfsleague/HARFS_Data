@@ -172,6 +172,16 @@
         "uid": "46940749",
         "card": "crb4yy8dl",
         "active": false
+      },
+      {
+        "uid": "90223282",
+        "card": "c7cq3nw3j",
+        "active": false
+      },
+      {
+        "uid": "0a569719",
+        "card": "c7gijr4os",
+        "active": false
       }
     ],
     "Sezar": [
@@ -190,6 +200,16 @@
         "card": "c85tfr00u",
         "active": false,
         "at": 1795717812872
+      },
+      {
+        "uid": "d4dacd82",
+        "card": "cie91q8ny",
+        "active": false
+      },
+      {
+        "uid": "c970a645",
+        "card": "c7gijr4os",
+        "active": false
       }
     ],
     "Bayern": [
@@ -209,12 +229,32 @@
         "uid": "cc8ac764",
         "card": "cgu9mcd0d",
         "active": false
+      },
+      {
+        "uid": "5113ebe2",
+        "card": "cie91q8ny",
+        "active": false
+      },
+      {
+        "uid": "a7554638",
+        "card": "c0xh7zi8l",
+        "active": false
       }
     ],
     "Yellow": [
       {
         "uid": "59123de9",
         "card": "no",
+        "active": false
+      },
+      {
+        "uid": "c5504e3d",
+        "card": "c7cq3nw3j",
+        "active": false
+      },
+      {
+        "uid": "ee00a993",
+        "card": "cqett0m37",
         "active": false
       }
     ]
@@ -225,6 +265,13 @@
     ]
   },
   "log": [
+    {
+      "ts": 1796928733849,
+      "type": "deal",
+      "season": 8,
+      "mark": "w6",
+      "text": "After matchweek 6: 2 random cards for every team"
+    },
     {
       "ts": 1796928725375,
       "type": "used",
@@ -453,7 +500,8 @@
       "start",
       "w0",
       "w2",
-      "w4"
+      "w4",
+      "w6"
     ]
   },
   "used": {
