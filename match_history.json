@@ -1,5 +1,34 @@
 [
   {
+    "home": "Bayern",
+    "away": "HOSI",
+    "score": "2-6",
+    "timestamp": "2026-12-10T19:16:31.658Z",
+    "fx": "r7m1",
+    "round": 7,
+    "cards": {
+      "Bayern": [
+        {
+          "card": "c7zq1z8u3",
+          "name": "Must Score 3>=",
+          "cancelled": false
+        },
+        {
+          "card": "cie91q8ny",
+          "name": "+2 Goal",
+          "cancelled": false
+        }
+      ],
+      "HOSI": [
+        {
+          "card": "cvmh4zurj",
+          "name": "Mirror",
+          "cancelled": false
+        }
+      ]
+    }
+  },
+  {
     "home": "Yellow",
     "away": "Bayern",
     "score": "2-1",
