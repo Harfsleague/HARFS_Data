@@ -164,12 +164,6 @@
         "active": false
       },
       {
-        "uid": "aed1691b",
-        "card": "cvmh4zurj",
-        "active": true,
-        "at": 1796928915044
-      },
-      {
         "uid": "46940749",
         "card": "crb4yy8dl",
         "active": false
@@ -210,12 +204,6 @@
     ],
     "Bayern": [
       {
-        "uid": "82fcb946",
-        "card": "c7zq1z8u3",
-        "active": true,
-        "at": 1796928774290
-      },
-      {
         "uid": "2aba7efc",
         "card": "cgu9mcd0d",
         "active": false,
@@ -225,12 +213,6 @@
         "uid": "cc8ac764",
         "card": "cgu9mcd0d",
         "active": false
-      },
-      {
-        "uid": "5113ebe2",
-        "card": "cie91q8ny",
-        "active": true,
-        "at": 1796928783554
       },
       {
         "uid": "a7554638",
@@ -262,6 +244,33 @@
     ]
   },
   "log": [
+    {
+      "ts": 1796930189597,
+      "type": "used",
+      "team": "HOSI",
+      "card": "cvmh4zurj",
+      "name": "Mirror",
+      "game": "L:r7m1",
+      "note": ""
+    },
+    {
+      "ts": 1796930189597,
+      "type": "used",
+      "team": "Bayern",
+      "card": "cie91q8ny",
+      "name": "+2 Goal",
+      "game": "L:r7m1",
+      "note": ""
+    },
+    {
+      "ts": 1796930189597,
+      "type": "used",
+      "team": "Bayern",
+      "card": "c7zq1z8u3",
+      "name": "Must Score 3>=",
+      "game": "L:r7m1",
+      "note": ""
+    },
     {
       "ts": 1796928733849,
       "type": "deal",
@@ -809,6 +818,35 @@
         ]
       },
       "away": null
+    },
+    "L:8:1792072105481:r7m1": {
+      "stage": "league",
+      "ts": 1796930189597,
+      "home": {
+        "team": "Bayern",
+        "cards": [
+          {
+            "card": "c7zq1z8u3",
+            "name": "Must Score 3>=",
+            "cancelled": false
+          },
+          {
+            "card": "cie91q8ny",
+            "name": "+2 Goal",
+            "cancelled": false
+          }
+        ]
+      },
+      "away": {
+        "team": "HOSI",
+        "cards": [
+          {
+            "card": "cvmh4zurj",
+            "name": "Mirror",
+            "cancelled": false
+          }
+        ]
+      }
     }
   },
   "bonus": {}
