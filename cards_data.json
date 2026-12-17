@@ -183,18 +183,6 @@
         "active": false
       },
       {
-        "uid": "1a36d58b",
-        "card": "no",
-        "active": true,
-        "at": 1797530812627
-      },
-      {
-        "uid": "38e83e9a",
-        "card": "c85tfr00u",
-        "active": true,
-        "at": 1797530666137
-      },
-      {
         "uid": "d4dacd82",
         "card": "cie91q8ny",
         "active": false,
@@ -226,18 +214,6 @@
     ],
     "Yellow": [
       {
-        "uid": "59123de9",
-        "card": "no",
-        "active": true,
-        "at": 1797532169435
-      },
-      {
-        "uid": "c5504e3d",
-        "card": "c7cq3nw3j",
-        "active": true,
-        "at": 1797532170842
-      },
-      {
         "uid": "ee00a993",
         "card": "cqett0m37",
         "active": false
@@ -250,6 +226,42 @@
     ]
   },
   "log": [
+    {
+      "ts": 1797532225983,
+      "type": "used",
+      "team": "Sezar",
+      "card": "no",
+      "name": "No",
+      "game": "L:r8m1",
+      "note": ""
+    },
+    {
+      "ts": 1797532225983,
+      "type": "used",
+      "team": "Sezar",
+      "card": "c85tfr00u",
+      "name": "x2 Long Range",
+      "game": "L:r8m1",
+      "note": "cancelled by the opponent's “No”"
+    },
+    {
+      "ts": 1797532225983,
+      "type": "used",
+      "team": "Yellow",
+      "card": "c7cq3nw3j",
+      "name": "Suspend",
+      "game": "L:r8m1",
+      "note": "cancelled by the opponent's “No”"
+    },
+    {
+      "ts": 1797532225983,
+      "type": "used",
+      "team": "Yellow",
+      "card": "no",
+      "name": "No",
+      "game": "L:r8m1",
+      "note": ""
+    },
     {
       "ts": 1796930189597,
       "type": "used",
@@ -865,6 +877,40 @@
       "ts": 1796932352154,
       "home": null,
       "away": null
+    },
+    "L:8:1792072105481:r8m1": {
+      "stage": "league",
+      "ts": 1797532225983,
+      "home": {
+        "team": "Yellow",
+        "cards": [
+          {
+            "card": "no",
+            "name": "No",
+            "cancelled": false
+          },
+          {
+            "card": "c7cq3nw3j",
+            "name": "Suspend",
+            "cancelled": true
+          }
+        ]
+      },
+      "away": {
+        "team": "Sezar",
+        "cards": [
+          {
+            "card": "c85tfr00u",
+            "name": "x2 Long Range",
+            "cancelled": true
+          },
+          {
+            "card": "no",
+            "name": "No",
+            "cancelled": false
+          }
+        ]
+      }
     }
   },
   "bonus": {}
