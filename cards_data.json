@@ -162,18 +162,6 @@
         "uid": "cde022c6",
         "card": "c7zq1z8u3",
         "active": false
-      },
-      {
-        "uid": "46940749",
-        "card": "crb4yy8dl",
-        "active": true,
-        "at": 1797532065286
-      },
-      {
-        "uid": "0a569719",
-        "card": "c7gijr4os",
-        "active": true,
-        "at": 1797532040999
       }
     ],
     "Sezar": [
@@ -212,14 +200,7 @@
         "active": false
       }
     ],
-    "Yellow": [
-      {
-        "uid": "ee00a993",
-        "card": "cqett0m37",
-        "active": true,
-        "at": 1797532243003
-      }
-    ]
+    "Yellow": []
   },
   "dealt": {
     "8": [
@@ -227,6 +208,33 @@
     ]
   },
   "log": [
+    {
+      "ts": 1797533807443,
+      "type": "used",
+      "team": "Yellow",
+      "card": "cqett0m37",
+      "name": "No Sub",
+      "game": "L:r8m2",
+      "note": ""
+    },
+    {
+      "ts": 1797533807443,
+      "type": "used",
+      "team": "HOSI",
+      "card": "crb4yy8dl",
+      "name": "Restart",
+      "game": "L:r8m2",
+      "note": ""
+    },
+    {
+      "ts": 1797533807443,
+      "type": "used",
+      "team": "HOSI",
+      "card": "c7gijr4os",
+      "name": "-1 Goal",
+      "game": "L:r8m2",
+      "note": ""
+    },
     {
       "ts": 1797532225983,
       "type": "used",
@@ -908,6 +916,35 @@
           {
             "card": "no",
             "name": "No",
+            "cancelled": false
+          }
+        ]
+      }
+    },
+    "L:8:1792072105481:r8m2": {
+      "stage": "league",
+      "ts": 1797533807443,
+      "home": {
+        "team": "HOSI",
+        "cards": [
+          {
+            "card": "c7gijr4os",
+            "name": "-1 Goal",
+            "cancelled": false
+          },
+          {
+            "card": "crb4yy8dl",
+            "name": "Restart",
+            "cancelled": false
+          }
+        ]
+      },
+      "away": {
+        "team": "Yellow",
+        "cards": [
+          {
+            "card": "cqett0m37",
+            "name": "No Sub",
             "cancelled": false
           }
         ]
