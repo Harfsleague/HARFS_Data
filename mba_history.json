@@ -1,149 +1,5 @@
 {
-  "current": {
-    "edition": 2,
-    "createdAt": 1793906698309,
-    "seasonId": 8,
-    "semis": [
-      {
-        "teams": [
-          "Bayern",
-          "Yellow"
-        ],
-        "wins": {
-          "Bayern": 3,
-          "Yellow": 2
-        },
-        "legs": [
-          {
-            "winner": "Bayern",
-            "scores": {
-              "Bayern": 5,
-              "Yellow": 1
-            },
-            "ts": 1795118419879,
-            "cards": {
-              "Bayern": [
-                {
-                  "card": "cgu9mcd0d",
-                  "name": "Exchange",
-                  "cancelled": false
-                }
-              ]
-            },
-            "editedAt": 1795118460795
-          },
-          {
-            "winner": "Yellow",
-            "scores": {
-              "Bayern": 2,
-              "Yellow": 3
-            },
-            "ts": 1795118446646,
-            "cards": {
-              "Yellow": [
-                {
-                  "card": "c7zq1z8u3",
-                  "name": "Must Score 3>=",
-                  "cancelled": false
-                },
-                {
-                  "card": "no",
-                  "name": "No",
-                  "cancelled": false
-                }
-              ]
-            },
-            "editedAt": 1795118477966
-          },
-          {
-            "winner": "Yellow",
-            "scores": {
-              "Bayern": 0,
-              "Yellow": 1
-            },
-            "ts": 1795118486128
-          },
-          {
-            "winner": "Bayern",
-            "scores": {
-              "Bayern": 1,
-              "Yellow": 0
-            },
-            "ts": 1795118494829
-          },
-          {
-            "winner": "Bayern",
-            "scores": {
-              "Bayern": 2,
-              "Yellow": 0
-            },
-            "ts": 1795118504596
-          }
-        ],
-        "winner": "Bayern"
-      },
-      {
-        "teams": [
-          "HOSI",
-          "Sezar"
-        ],
-        "wins": {
-          "HOSI": 3,
-          "Sezar": 1
-        },
-        "legs": [
-          {
-            "winner": "HOSI",
-            "scores": {
-              "HOSI": 2,
-              "Sezar": 1
-            },
-            "ts": 1793907876585
-          },
-          {
-            "winner": "HOSI",
-            "scores": {
-              "HOSI": 3,
-              "Sezar": 2
-            },
-            "ts": 1793908773056
-          },
-          {
-            "winner": "Sezar",
-            "scores": {
-              "HOSI": 2,
-              "Sezar": 4
-            },
-            "ts": 1793910179366
-          },
-          {
-            "winner": "HOSI",
-            "scores": {
-              "HOSI": 3,
-              "Sezar": 2
-            },
-            "ts": 1795113020628
-          }
-        ],
-        "winner": "HOSI"
-      }
-    ],
-    "final": {
-      "winner": null
-    },
-    "thirdPlace": {
-      "winner": "Sezar",
-      "scores": {
-        "Yellow": 0,
-        "Sezar": 5
-      },
-      "teams": [
-        "Yellow",
-        "Sezar"
-      ],
-      "ts": 1798136517582
-    }
-  },
+  "current": null,
   "completed": [
     {
       "edition": 1,
@@ -268,6 +124,164 @@
           "Bayern"
         ],
         "ts": 1791735687257
+      }
+    },
+    {
+      "edition": 2,
+      "createdAt": 1793906698309,
+      "finishedAt": 1798137615978,
+      "gold": "HOSI",
+      "silver": "Bayern",
+      "bronze": "Sezar",
+      "fourth": "Yellow",
+      "semis": [
+        {
+          "teams": [
+            "Bayern",
+            "Yellow"
+          ],
+          "wins": {
+            "Bayern": 3,
+            "Yellow": 2
+          },
+          "legs": [
+            {
+              "winner": "Bayern",
+              "scores": {
+                "Bayern": 5,
+                "Yellow": 1
+              },
+              "ts": 1795118419879,
+              "cards": {
+                "Bayern": [
+                  {
+                    "card": "cgu9mcd0d",
+                    "name": "Exchange",
+                    "cancelled": false
+                  }
+                ]
+              },
+              "editedAt": 1795118460795
+            },
+            {
+              "winner": "Yellow",
+              "scores": {
+                "Bayern": 2,
+                "Yellow": 3
+              },
+              "ts": 1795118446646,
+              "cards": {
+                "Yellow": [
+                  {
+                    "card": "c7zq1z8u3",
+                    "name": "Must Score 3>=",
+                    "cancelled": false
+                  },
+                  {
+                    "card": "no",
+                    "name": "No",
+                    "cancelled": false
+                  }
+                ]
+              },
+              "editedAt": 1795118477966
+            },
+            {
+              "winner": "Yellow",
+              "scores": {
+                "Bayern": 0,
+                "Yellow": 1
+              },
+              "ts": 1795118486128
+            },
+            {
+              "winner": "Bayern",
+              "scores": {
+                "Bayern": 1,
+                "Yellow": 0
+              },
+              "ts": 1795118494829
+            },
+            {
+              "winner": "Bayern",
+              "scores": {
+                "Bayern": 2,
+                "Yellow": 0
+              },
+              "ts": 1795118504596
+            }
+          ],
+          "winner": "Bayern"
+        },
+        {
+          "teams": [
+            "HOSI",
+            "Sezar"
+          ],
+          "wins": {
+            "HOSI": 3,
+            "Sezar": 1
+          },
+          "legs": [
+            {
+              "winner": "HOSI",
+              "scores": {
+                "HOSI": 2,
+                "Sezar": 1
+              },
+              "ts": 1793907876585
+            },
+            {
+              "winner": "HOSI",
+              "scores": {
+                "HOSI": 3,
+                "Sezar": 2
+              },
+              "ts": 1793908773056
+            },
+            {
+              "winner": "Sezar",
+              "scores": {
+                "HOSI": 2,
+                "Sezar": 4
+              },
+              "ts": 1793910179366
+            },
+            {
+              "winner": "HOSI",
+              "scores": {
+                "HOSI": 3,
+                "Sezar": 2
+              },
+              "ts": 1795113020628
+            }
+          ],
+          "winner": "HOSI"
+        }
+      ],
+      "final": {
+        "winner": "HOSI",
+        "scores": {
+          "Bayern": 2,
+          "HOSI": 4
+        },
+        "teams": [
+          "Bayern",
+          "HOSI"
+        ],
+        "ts": 1798137615975
+      },
+      "thirdPlace": {
+        "winner": "Sezar",
+        "scores": {
+          "Yellow": 0,
+          "Sezar": 5
+        },
+        "teams": [
+          "Yellow",
+          "Sezar"
+        ],
+        "ts": 1798136517582
       }
     }
   ]
