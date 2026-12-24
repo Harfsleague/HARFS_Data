@@ -150,6 +150,17 @@
       }
     ],
     "cupEdition": 2,
-    "superCup": null
+    "superCup": {
+      "teams": [
+        "Sezar",
+        "HOSI"
+      ],
+      "scores": {
+        "Sezar": 0,
+        "HOSI": 3
+      },
+      "winner": "HOSI",
+      "ts": 1798139344032
+    }
   }
 }
