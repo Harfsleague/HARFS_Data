@@ -1,74 +1,74 @@
 {
   "v": 1,
   "current": {
-    "seasonId": 8,
-    "createdAt": 1792072105481,
+    "seasonId": 9,
+    "createdAt": 1798139393059,
     "fixtures": [
       {
         "id": "r1m1",
         "round": 1,
-        "home": "Sezar",
+        "home": "HOSI",
         "away": "Bayern"
       },
       {
         "id": "r1m2",
         "round": 1,
-        "home": "HOSI",
+        "home": "Sezar",
         "away": "Bayern"
       },
       {
         "id": "r1m3",
         "round": 1,
-        "home": "HOSI",
-        "away": "Sezar"
+        "home": "Sezar",
+        "away": "HOSI"
       },
       {
         "id": "r2m1",
         "round": 2,
         "home": "Yellow",
-        "away": "HOSI"
+        "away": "Bayern"
       },
       {
         "id": "r2m2",
         "round": 2,
-        "home": "Yellow",
-        "away": "Bayern"
+        "home": "HOSI",
+        "away": "Yellow"
       },
       {
         "id": "r2m3",
         "round": 2,
-        "home": "Sezar",
-        "away": "Yellow"
+        "home": "Yellow",
+        "away": "Sezar"
       },
       {
         "id": "r3m1",
         "round": 3,
-        "home": "Sezar",
-        "away": "HOSI"
+        "home": "HOSI",
+        "away": "Sezar"
       },
       {
         "id": "r3m2",
         "round": 3,
         "home": "Bayern",
-        "away": "Sezar"
+        "away": "HOSI"
       },
       {
         "id": "r3m3",
         "round": 3,
         "home": "Bayern",
-        "away": "HOSI"
+        "away": "Sezar"
       },
       {
         "id": "r4m1",
         "round": 4,
-        "home": "Yellow",
-        "away": "Sezar"
+        "home": "Sezar",
+        "away": "Yellow"
       },
       {
         "id": "r4m2",
         "round": 4,
-        "home": "HOSI",
-        "away": "Yellow"
+        "home": "Yellow",
+        "away": "HOSI"
       },
       {
         "id": "r4m3",
@@ -79,26 +79,26 @@
       {
         "id": "r5m1",
         "round": 5,
-        "home": "HOSI",
-        "away": "Sezar"
+        "home": "Sezar",
+        "away": "HOSI"
       },
       {
         "id": "r5m2",
         "round": 5,
-        "home": "Sezar",
+        "home": "HOSI",
         "away": "Bayern"
       },
       {
         "id": "r5m3",
         "round": 5,
-        "home": "HOSI",
+        "home": "Sezar",
         "away": "Bayern"
       },
       {
         "id": "r6m1",
         "round": 6,
-        "home": "Sezar",
-        "away": "Yellow"
+        "home": "Yellow",
+        "away": "Sezar"
       },
       {
         "id": "r6m2",
@@ -109,8 +109,8 @@
       {
         "id": "r6m3",
         "round": 6,
-        "home": "Yellow",
-        "away": "HOSI"
+        "home": "HOSI",
+        "away": "Yellow"
       },
       {
         "id": "r7m1",
@@ -121,26 +121,26 @@
       {
         "id": "r7m2",
         "round": 7,
-        "home": "Bayern",
+        "home": "HOSI",
         "away": "Sezar"
       },
       {
         "id": "r7m3",
         "round": 7,
-        "home": "Sezar",
-        "away": "HOSI"
+        "home": "Bayern",
+        "away": "Sezar"
       },
       {
         "id": "r8m1",
         "round": 8,
-        "home": "Yellow",
-        "away": "Sezar"
+        "home": "Sezar",
+        "away": "Yellow"
       },
       {
         "id": "r8m2",
         "round": 8,
-        "home": "HOSI",
-        "away": "Yellow"
+        "home": "Yellow",
+        "away": "HOSI"
       },
       {
         "id": "r8m3",
@@ -149,18 +149,7 @@
         "away": "Yellow"
       }
     ],
-    "cupEdition": 2,
-    "superCup": {
-      "teams": [
-        "Sezar",
-        "HOSI"
-      ],
-      "scores": {
-        "Sezar": 0,
-        "HOSI": 3
-      },
-      "winner": "HOSI",
-      "ts": 1798139344032
-    }
+    "cupEdition": null,
+    "superCup": null
   }
 }
