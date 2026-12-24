@@ -132,7 +132,16 @@
       "winner": null
     },
     "thirdPlace": {
-      "winner": null
+      "winner": "Sezar",
+      "scores": {
+        "Yellow": 0,
+        "Sezar": 5
+      },
+      "teams": [
+        "Yellow",
+        "Sezar"
+      ],
+      "ts": 1798136517582
     }
   },
   "completed": [
