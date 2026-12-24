@@ -433,10 +433,16 @@
     "date": "2026-10-01T20:38:57.146Z",
     "cupEdition": 1,
     "superCup": {
-        "teams": ["HOSI", "Sezar"],
-        "scores": { "HOSI": 1, "Sezar": 2 },
-        "winner": "Sezar",
-        "ts": 1791740000000
+      "teams": [
+        "HOSI",
+        "Sezar"
+      ],
+      "scores": {
+        "HOSI": 1,
+        "Sezar": 2
+      },
+      "winner": "Sezar",
+      "ts": 1791740000000
     },
     "table": [
       {
@@ -625,6 +631,591 @@
         "away": "HOSI",
         "score": "4-5",
         "timestamp": "2026-08-26T19:25:35.814Z"
+      }
+    ]
+  },
+  {
+    "seasonId": 8,
+    "date": "2026-12-24T19:09:48.038Z",
+    "table": [
+      {
+        "name": "Sezar",
+        "P": 12,
+        "W": 9,
+        "D": 0,
+        "L": 3,
+        "GF": 39,
+        "GA": 22,
+        "Pts": 27
+      },
+      {
+        "name": "HOSI",
+        "P": 12,
+        "W": 9,
+        "D": 0,
+        "L": 3,
+        "GF": 41,
+        "GA": 25,
+        "Pts": 27
+      },
+      {
+        "name": "Bayern",
+        "P": 12,
+        "W": 4,
+        "D": 1,
+        "L": 7,
+        "GF": 23,
+        "GA": 29,
+        "Pts": 13
+      },
+      {
+        "name": "Yellow",
+        "P": 12,
+        "W": 1,
+        "D": 1,
+        "L": 10,
+        "GF": 9,
+        "GA": 36,
+        "Pts": 4
+      }
+    ],
+    "history": [
+      {
+        "home": "Bayern",
+        "away": "Yellow",
+        "score": "1-1",
+        "timestamp": "2026-12-17T19:54:27.745Z",
+        "fx": "r8m3",
+        "round": 8
+      },
+      {
+        "home": "HOSI",
+        "away": "Yellow",
+        "score": "2-0",
+        "timestamp": "2026-12-17T18:56:48.138Z",
+        "fx": "r8m2",
+        "round": 8,
+        "cards": {
+          "HOSI": [
+            {
+              "card": "c7gijr4os",
+              "name": "-1 Goal",
+              "cancelled": false
+            },
+            {
+              "card": "crb4yy8dl",
+              "name": "Restart",
+              "cancelled": false
+            }
+          ],
+          "Yellow": [
+            {
+              "card": "cqett0m37",
+              "name": "No Sub",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Yellow",
+        "away": "Sezar",
+        "score": "0-5",
+        "timestamp": "2026-12-17T18:30:26.520Z",
+        "fx": "r8m1",
+        "round": 8,
+        "cards": {
+          "Yellow": [
+            {
+              "card": "no",
+              "name": "No",
+              "cancelled": false
+            },
+            {
+              "card": "c7cq3nw3j",
+              "name": "Suspend",
+              "cancelled": true
+            }
+          ],
+          "Sezar": [
+            {
+              "card": "c85tfr00u",
+              "name": "x2 Long Range",
+              "cancelled": true
+            },
+            {
+              "card": "no",
+              "name": "No",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Bayern",
+        "away": "Sezar",
+        "score": "3-4",
+        "timestamp": "2026-12-10T19:52:34.485Z",
+        "fx": "r7m2",
+        "round": 7
+      },
+      {
+        "home": "Sezar",
+        "away": "HOSI",
+        "score": "6-4",
+        "timestamp": "2026-12-10T19:35:03.795Z",
+        "fx": "r7m3",
+        "round": 7
+      },
+      {
+        "home": "Bayern",
+        "away": "HOSI",
+        "score": "2-6",
+        "timestamp": "2026-12-10T19:16:31.658Z",
+        "fx": "r7m1",
+        "round": 7,
+        "cards": {
+          "Bayern": [
+            {
+              "card": "c7zq1z8u3",
+              "name": "Must Score 3>=",
+              "cancelled": false
+            },
+            {
+              "card": "cie91q8ny",
+              "name": "+2 Goal",
+              "cancelled": false
+            }
+          ],
+          "HOSI": [
+            {
+              "card": "cvmh4zurj",
+              "name": "Mirror",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Yellow",
+        "away": "Bayern",
+        "score": "2-1",
+        "timestamp": "2026-12-10T18:52:07.581Z",
+        "fx": "r6m2",
+        "round": 6,
+        "cards": {
+          "Yellow": [
+            {
+              "card": "cnyqn1uld",
+              "name": "Boost Player",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Sezar",
+        "away": "Yellow",
+        "score": "4-1",
+        "timestamp": "2026-12-10T18:31:09.347Z",
+        "fx": "r6m1",
+        "round": 6
+      },
+      {
+        "home": "Yellow",
+        "away": "HOSI",
+        "score": "2-3",
+        "timestamp": "2026-12-10T18:12:34.872Z",
+        "fx": "r6m3",
+        "round": 6
+      },
+      {
+        "home": "HOSI",
+        "away": "Bayern",
+        "score": "3-0",
+        "timestamp": "2026-11-26T19:26:35.731Z",
+        "fx": "r5m3",
+        "round": 5
+      },
+      {
+        "home": "Sezar",
+        "away": "Bayern",
+        "score": "2-3",
+        "timestamp": "2026-11-26T19:26:20.053Z",
+        "fx": "r5m2",
+        "round": 5
+      },
+      {
+        "home": "HOSI",
+        "away": "Sezar",
+        "score": "5-3",
+        "timestamp": "2026-11-26T19:25:51.000Z",
+        "fx": "r5m1",
+        "round": 5,
+        "cards": {
+          "HOSI": [
+            {
+              "card": "c7gijr4os",
+              "name": "-1 Goal",
+              "cancelled": false
+            }
+          ],
+          "Sezar": [
+            {
+              "card": "crb4yy8dl",
+              "name": "Restart",
+              "cancelled": false
+            },
+            {
+              "card": "cc2risvvh",
+              "name": "Never",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Bayern",
+        "away": "Yellow",
+        "score": "2-0",
+        "timestamp": "2026-11-05T19:24:29.741Z",
+        "fx": "r4m3",
+        "round": 4,
+        "cards": {
+          "Bayern": [
+            {
+              "card": "no",
+              "name": "No",
+              "cancelled": false
+            },
+            {
+              "card": "crb4yy8dl",
+              "name": "Restart",
+              "cancelled": false
+            }
+          ],
+          "Yellow": [
+            {
+              "card": "cgu9mcd0d",
+              "name": "Exchange",
+              "cancelled": true
+            }
+          ]
+        }
+      },
+      {
+        "home": "Yellow",
+        "away": "Sezar",
+        "score": "0-2",
+        "timestamp": "2026-11-05T18:57:57.158Z",
+        "fx": "r4m1",
+        "round": 4,
+        "cards": {
+          "Yellow": [
+            {
+              "card": "c7cq3nw3j",
+              "name": "Suspend",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "HOSI",
+        "away": "Yellow",
+        "score": "4-1",
+        "timestamp": "2026-11-05T18:39:03.642Z",
+        "fx": "r4m2",
+        "round": 4,
+        "cards": {
+          "Yellow": [
+            {
+              "card": "cgumsf7bz",
+              "name": "Ban Player",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Bayern",
+        "away": "Sezar",
+        "score": "0-3",
+        "timestamp": "2026-10-29T18:47:56.389Z",
+        "fx": "r3m2",
+        "round": 3
+      },
+      {
+        "home": "Bayern",
+        "away": "HOSI",
+        "score": "1-2",
+        "timestamp": "2026-10-29T18:29:29.692Z",
+        "fx": "r3m3",
+        "round": 3
+      },
+      {
+        "home": "Sezar",
+        "away": "HOSI",
+        "score": "3-2",
+        "timestamp": "2026-10-29T18:11:18.856Z",
+        "fx": "r3m1",
+        "round": 3,
+        "cards": {
+          "Sezar": [
+            {
+              "card": "cqett0m37",
+              "name": "No Sub",
+              "cancelled": false
+            },
+            {
+              "card": "c39jlys9u",
+              "name": "Chaos Shift",
+              "cancelled": false
+            }
+          ],
+          "HOSI": [
+            {
+              "card": "cc2risvvh",
+              "name": "Never",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Yellow",
+        "away": "HOSI",
+        "score": "1-4",
+        "timestamp": "2026-10-22T19:32:47.400Z",
+        "fx": "r2m1",
+        "round": 2,
+        "cards": {
+          "Yellow": [
+            {
+              "card": "c0z49jmqs",
+              "name": "Legend Team",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Sezar",
+        "away": "Yellow",
+        "score": "3-0",
+        "timestamp": "2026-10-22T19:32:25.796Z",
+        "fx": "r2m3",
+        "round": 2,
+        "cards": {
+          "Sezar": [
+            {
+              "card": "c0z49jmqs",
+              "name": "Legend Team",
+              "cancelled": false
+            }
+          ]
+        }
+      },
+      {
+        "home": "Yellow",
+        "away": "Bayern",
+        "score": "1-5",
+        "timestamp": "2026-10-22T19:32:07.221Z",
+        "fx": "r2m2",
+        "round": 2
+      },
+      {
+        "home": "Sezar",
+        "away": "Bayern",
+        "score": "2-1",
+        "timestamp": "2026-10-15T19:10:29.405Z",
+        "fx": "r1m1",
+        "round": 1
+      },
+      {
+        "home": "HOSI",
+        "away": "Sezar",
+        "score": "3-2",
+        "timestamp": "2026-10-15T19:10:17.173Z",
+        "fx": "r1m3",
+        "round": 1
+      },
+      {
+        "home": "HOSI",
+        "away": "Bayern",
+        "score": "3-4",
+        "timestamp": "2026-10-15T18:44:22.142Z",
+        "fx": "r1m2",
+        "round": 1,
+        "cards": {
+          "Bayern": [
+            {
+              "card": "c4catfbtq",
+              "name": "+1 Goal",
+              "cancelled": false
+            }
+          ]
+        }
+      }
+    ],
+    "superCup": {
+      "teams": [
+        "Sezar",
+        "HOSI"
+      ],
+      "scores": {
+        "Sezar": 0,
+        "HOSI": 3
+      },
+      "winner": "HOSI",
+      "ts": 1798139344032
+    },
+    "cupEdition": 2,
+    "complete": true,
+    "schedule": [
+      {
+        "round": 1,
+        "home": "Sezar",
+        "away": "Bayern",
+        "score": "2-1"
+      },
+      {
+        "round": 1,
+        "home": "HOSI",
+        "away": "Bayern",
+        "score": "3-4"
+      },
+      {
+        "round": 1,
+        "home": "HOSI",
+        "away": "Sezar",
+        "score": "3-2"
+      },
+      {
+        "round": 2,
+        "home": "Yellow",
+        "away": "HOSI",
+        "score": "1-4"
+      },
+      {
+        "round": 2,
+        "home": "Yellow",
+        "away": "Bayern",
+        "score": "1-5"
+      },
+      {
+        "round": 2,
+        "home": "Sezar",
+        "away": "Yellow",
+        "score": "3-0"
+      },
+      {
+        "round": 3,
+        "home": "Sezar",
+        "away": "HOSI",
+        "score": "3-2"
+      },
+      {
+        "round": 3,
+        "home": "Bayern",
+        "away": "Sezar",
+        "score": "0-3"
+      },
+      {
+        "round": 3,
+        "home": "Bayern",
+        "away": "HOSI",
+        "score": "1-2"
+      },
+      {
+        "round": 4,
+        "home": "Yellow",
+        "away": "Sezar",
+        "score": "0-2"
+      },
+      {
+        "round": 4,
+        "home": "HOSI",
+        "away": "Yellow",
+        "score": "4-1"
+      },
+      {
+        "round": 4,
+        "home": "Bayern",
+        "away": "Yellow",
+        "score": "2-0"
+      },
+      {
+        "round": 5,
+        "home": "HOSI",
+        "away": "Sezar",
+        "score": "5-3"
+      },
+      {
+        "round": 5,
+        "home": "Sezar",
+        "away": "Bayern",
+        "score": "2-3"
+      },
+      {
+        "round": 5,
+        "home": "HOSI",
+        "away": "Bayern",
+        "score": "3-0"
+      },
+      {
+        "round": 6,
+        "home": "Sezar",
+        "away": "Yellow",
+        "score": "4-1"
+      },
+      {
+        "round": 6,
+        "home": "Yellow",
+        "away": "Bayern",
+        "score": "2-1"
+      },
+      {
+        "round": 6,
+        "home": "Yellow",
+        "away": "HOSI",
+        "score": "2-3"
+      },
+      {
+        "round": 7,
+        "home": "Bayern",
+        "away": "HOSI",
+        "score": "2-6"
+      },
+      {
+        "round": 7,
+        "home": "Bayern",
+        "away": "Sezar",
+        "score": "3-4"
+      },
+      {
+        "round": 7,
+        "home": "Sezar",
+        "away": "HOSI",
+        "score": "6-4"
+      },
+      {
+        "round": 8,
+        "home": "Yellow",
+        "away": "Sezar",
+        "score": "0-5"
+      },
+      {
+        "round": 8,
+        "home": "HOSI",
+        "away": "Yellow",
+        "score": "2-0"
+      },
+      {
+        "round": 8,
+        "home": "Bayern",
+        "away": "Yellow",
+        "score": "1-1"
       }
     ]
   }
