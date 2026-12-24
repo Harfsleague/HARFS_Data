@@ -154,54 +154,92 @@
   "hands": {
     "HOSI": [
       {
-        "uid": "03a2fbcf",
+        "uid": "715ab57f",
         "card": "no",
         "active": false
       },
       {
-        "uid": "cde022c6",
-        "card": "c7zq1z8u3",
+        "uid": "100837a1",
+        "card": "no",
+        "active": false
+      },
+      {
+        "uid": "09b82704",
+        "card": "c7cq3nw3j",
+        "active": false
+      },
+      {
+        "uid": "a3c1767e",
+        "card": "crb4yy8dl",
         "active": false
       }
     ],
     "Sezar": [
       {
-        "uid": "a5e9881d",
+        "uid": "fdd9214c",
         "card": "no",
         "active": false
       },
       {
-        "uid": "d4dacd82",
-        "card": "cie91q8ny",
-        "active": false,
-        "at": 1797530669978
+        "uid": "555ee94c",
+        "card": "no",
+        "active": false
       },
       {
-        "uid": "c970a645",
-        "card": "c7gijr4os",
+        "uid": "67519233",
+        "card": "combo",
+        "active": false
+      },
+      {
+        "uid": "86c02826",
+        "card": "cqznou6k1",
         "active": false
       }
     ],
     "Bayern": [
       {
-        "uid": "2aba7efc",
-        "card": "cgu9mcd0d",
-        "active": false,
-        "at": 1797676077105
+        "uid": "46750fae",
+        "card": "no",
+        "active": false
       },
       {
-        "uid": "cc8ac764",
-        "card": "cgu9mcd0d",
-        "active": false,
-        "at": 1797676073978
+        "uid": "bbcf7952",
+        "card": "no",
+        "active": false
       },
       {
-        "uid": "a7554638",
+        "uid": "96b23a07",
         "card": "c0xh7zi8l",
+        "active": false
+      },
+      {
+        "uid": "b1f5dd80",
+        "card": "c7gijr4os",
         "active": false
       }
     ],
-    "Yellow": []
+    "Yellow": [
+      {
+        "uid": "a889cab4",
+        "card": "no",
+        "active": false
+      },
+      {
+        "uid": "f8245058",
+        "card": "no",
+        "active": false
+      },
+      {
+        "uid": "cfec40fc",
+        "card": "cgumsf7bz",
+        "active": false
+      },
+      {
+        "uid": "6c855307",
+        "card": "combo",
+        "active": false
+      }
+    ]
   },
   "dealt": {
     "8": [
@@ -209,6 +247,19 @@
     ]
   },
   "log": [
+    {
+      "ts": 1798139396216,
+      "type": "deal",
+      "season": 9,
+      "mark": "w0",
+      "text": "Season 9: 2 random cards for every team"
+    },
+    {
+      "ts": 1798139396216,
+      "type": "season",
+      "season": 9,
+      "text": "Season 9: every team received 2 “No” cards"
+    },
     {
       "ts": 1797533807443,
       "type": "used",
@@ -536,6 +587,10 @@
       "w2",
       "w4",
       "w6"
+    ],
+    "9:1798139393059": [
+      "start",
+      "w0"
     ]
   },
   "used": {
