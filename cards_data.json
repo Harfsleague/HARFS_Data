@@ -956,6 +956,12 @@
       "ts": 1797537266902,
       "home": null,
       "away": null
+    },
+    "C:2:third": {
+      "stage": "third",
+      "ts": 1798136518842,
+      "home": null,
+      "away": null
     }
   },
   "bonus": {}
