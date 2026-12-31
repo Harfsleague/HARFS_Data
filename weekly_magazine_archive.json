@@ -1,5 +1,619 @@
 [
   {
+    "issueNumber": 14,
+    "issueDate": "2026-12-31",
+    "generatedAt": "2026-12-31T20:05:44.100Z",
+    "coverImage": "mag1.png",
+    "standingsTable": [
+      {
+        "name": "HOSI",
+        "P": 2,
+        "W": 1,
+        "D": 0,
+        "L": 1,
+        "GF": 5,
+        "GA": 6,
+        "Pts": 3
+      },
+      {
+        "name": "Sezar",
+        "P": 2,
+        "W": 1,
+        "D": 0,
+        "L": 1,
+        "GF": 5,
+        "GA": 6,
+        "Pts": 3
+      },
+      {
+        "name": "Bayern",
+        "P": 2,
+        "W": 1,
+        "D": 0,
+        "L": 1,
+        "GF": 7,
+        "GA": 5,
+        "Pts": 3
+      },
+      {
+        "name": "Yellow",
+        "P": 0,
+        "W": 0,
+        "D": 0,
+        "L": 0,
+        "GF": 0,
+        "GA": 0,
+        "Pts": 0
+      }
+    ],
+    "seasonContext": {
+      "status": "season_in_progress",
+      "tableRepresents": "live_season",
+      "endedSeasonId": null,
+      "newSeasonMatchesPlayed": 3
+    },
+    "justEndedSeason": null,
+    "weekType": "league_only",
+    "leagueWeek": {
+      "matchesThisWeek": 3,
+      "isActive": true
+    },
+    "schedule": {
+      "status": "active",
+      "seasonId": 9,
+      "phase": "league_a",
+      "phaseLabelFa": "نیم‌فصل اول لیگ",
+      "leagueIdleByDesign": false,
+      "leagueMatchweek": {
+        "current": 2,
+        "total": 8,
+        "fixturesPlayed": 3,
+        "fixturesTotal": 24
+      },
+      "gamesPerTeam": 12,
+      "stages": [
+        {
+          "id": "league_a",
+          "label": "لیگ — هفته‌های ۱ تا ۴",
+          "status": "active"
+        },
+        {
+          "id": "cup_semis",
+          "label": "نیمه‌نهایی CUP",
+          "status": "upcoming"
+        },
+        {
+          "id": "league_b",
+          "label": "لیگ — هفته‌های ۵ تا ۸",
+          "status": "upcoming"
+        },
+        {
+          "id": "cup_finals",
+          "label": "فینال و رده‌بندی CUP",
+          "status": "upcoming"
+        },
+        {
+          "id": "supercup",
+          "label": "سوپرکاپ",
+          "status": "upcoming"
+        }
+      ],
+      "nextStepFa": "هفتهٔ 2 از ۸ لیگ؛ بعد از هفتهٔ ۴ نیمه‌نهایی CUP شروع می‌شود",
+      "leagueFixturesPlayedThisWeek": [
+        {
+          "round": 1,
+          "home": "HOSI",
+          "away": "Bayern",
+          "score": "1-5"
+        },
+        {
+          "round": 1,
+          "home": "Sezar",
+          "away": "Bayern",
+          "score": "4-2"
+        },
+        {
+          "round": 1,
+          "home": "Sezar",
+          "away": "HOSI",
+          "score": "1-4"
+        }
+      ],
+      "nextLeagueFixtures": [
+        {
+          "round": 2,
+          "home": "Yellow",
+          "away": "Bayern",
+          "score": null
+        },
+        {
+          "round": 2,
+          "home": "HOSI",
+          "away": "Yellow",
+          "score": null
+        },
+        {
+          "round": 2,
+          "home": "Yellow",
+          "away": "Sezar",
+          "score": null
+        }
+      ],
+      "leagueFixturesAfterThat": [
+        {
+          "round": 3,
+          "home": "HOSI",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 3,
+          "home": "Bayern",
+          "away": "HOSI",
+          "score": null
+        },
+        {
+          "round": 3,
+          "home": "Bayern",
+          "away": "Sezar",
+          "score": null
+        }
+      ],
+      "fullTimetable": [
+        {
+          "round": 1,
+          "home": "HOSI",
+          "away": "Bayern",
+          "score": "1-5"
+        },
+        {
+          "round": 1,
+          "home": "Sezar",
+          "away": "Bayern",
+          "score": "4-2"
+        },
+        {
+          "round": 1,
+          "home": "Sezar",
+          "away": "HOSI",
+          "score": "1-4"
+        },
+        {
+          "round": 2,
+          "home": "Yellow",
+          "away": "Bayern",
+          "score": null
+        },
+        {
+          "round": 2,
+          "home": "HOSI",
+          "away": "Yellow",
+          "score": null
+        },
+        {
+          "round": 2,
+          "home": "Yellow",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 3,
+          "home": "HOSI",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 3,
+          "home": "Bayern",
+          "away": "HOSI",
+          "score": null
+        },
+        {
+          "round": 3,
+          "home": "Bayern",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 4,
+          "home": "Sezar",
+          "away": "Yellow",
+          "score": null
+        },
+        {
+          "round": 4,
+          "home": "Yellow",
+          "away": "HOSI",
+          "score": null
+        },
+        {
+          "round": 4,
+          "home": "Bayern",
+          "away": "Yellow",
+          "score": null
+        },
+        {
+          "round": 5,
+          "home": "Sezar",
+          "away": "HOSI",
+          "score": null
+        },
+        {
+          "round": 5,
+          "home": "HOSI",
+          "away": "Bayern",
+          "score": null
+        },
+        {
+          "round": 5,
+          "home": "Sezar",
+          "away": "Bayern",
+          "score": null
+        },
+        {
+          "round": 6,
+          "home": "Yellow",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 6,
+          "home": "Yellow",
+          "away": "Bayern",
+          "score": null
+        },
+        {
+          "round": 6,
+          "home": "HOSI",
+          "away": "Yellow",
+          "score": null
+        },
+        {
+          "round": 7,
+          "home": "Bayern",
+          "away": "HOSI",
+          "score": null
+        },
+        {
+          "round": 7,
+          "home": "HOSI",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 7,
+          "home": "Bayern",
+          "away": "Sezar",
+          "score": null
+        },
+        {
+          "round": 8,
+          "home": "Sezar",
+          "away": "Yellow",
+          "score": null
+        },
+        {
+          "round": 8,
+          "home": "Yellow",
+          "away": "HOSI",
+          "score": null
+        },
+        {
+          "round": 8,
+          "home": "Bayern",
+          "away": "Yellow",
+          "score": null
+        }
+      ]
+    },
+    "superCup": {
+      "hasActivity": false,
+      "status": "not_yet_known",
+      "teams": null,
+      "leagueChampion": null,
+      "cupChampion": null,
+      "sameTeamWonBoth": null,
+      "doubleRuleNote": "اگر یک تیم هم قهرمان لیگ و هم قهرمان CUP شود، حریفش در سوپرکاپ نایب‌قهرمان لیگ است",
+      "result": null,
+      "playedThisWeek": false,
+      "past": [
+        {
+          "seasonId": 7,
+          "winner": "Sezar",
+          "teams": [
+            "HOSI",
+            "Sezar"
+          ],
+          "score": "1-2"
+        },
+        {
+          "seasonId": 8,
+          "winner": "HOSI",
+          "teams": [
+            "Sezar",
+            "HOSI"
+          ],
+          "score": "0-3"
+        }
+      ]
+    },
+    "cup": {
+      "hasActivity": false,
+      "openEdition": null,
+      "pastEditions": [
+        {
+          "edition": 1,
+          "gold": "Sezar",
+          "silver": "HOSI",
+          "bronze": "Yellow",
+          "fourth": "Bayern"
+        },
+        {
+          "edition": 2,
+          "gold": "HOSI",
+          "silver": "Bayern",
+          "bronze": "Sezar",
+          "fourth": "Yellow"
+        }
+      ]
+    },
+    "recentMatches": [
+      {
+        "home": "Sezar",
+        "away": "Bayern",
+        "score": "4-2",
+        "timestamp": "2026-12-31T19:20:30.286Z"
+      },
+      {
+        "home": "HOSI",
+        "away": "Bayern",
+        "score": "1-5",
+        "timestamp": "2026-12-31T18:50:21.437Z"
+      },
+      {
+        "home": "Sezar",
+        "away": "HOSI",
+        "score": "1-4",
+        "timestamp": "2026-12-31T18:19:52.396Z"
+      }
+    ],
+    "formGuide": [
+      {
+        "team": "HOSI",
+        "form": [
+          "L",
+          "W"
+        ],
+        "streakType": "L",
+        "streakCount": 1
+      },
+      {
+        "team": "Sezar",
+        "form": [
+          "W",
+          "L"
+        ],
+        "streakType": "W",
+        "streakCount": 1
+      },
+      {
+        "team": "Bayern",
+        "form": [
+          "L",
+          "W"
+        ],
+        "streakType": "L",
+        "streakCount": 1
+      },
+      {
+        "team": "Yellow",
+        "form": [],
+        "streakType": null,
+        "streakCount": 0
+      }
+    ],
+    "weeklyRecords": {
+      "highestScoring": {
+        "home": "Sezar",
+        "away": "Bayern",
+        "score": "4-2",
+        "timestamp": "2026-12-31T19:20:30.286Z",
+        "total": 6
+      },
+      "biggestMargin": {
+        "home": "HOSI",
+        "away": "Bayern",
+        "score": "1-5",
+        "timestamp": "2026-12-31T18:50:21.437Z",
+        "margin": 4
+      }
+    },
+    "titleRace": {
+      "leader": "HOSI",
+      "leaderPts": 3,
+      "gaps": [
+        {
+          "team": "HOSI",
+          "pts": 3,
+          "gapToLeader": 0
+        },
+        {
+          "team": "Sezar",
+          "pts": 3,
+          "gapToLeader": 0
+        },
+        {
+          "team": "Bayern",
+          "pts": 3,
+          "gapToLeader": 0
+        },
+        {
+          "team": "Yellow",
+          "pts": 0,
+          "gapToLeader": 3
+        }
+      ]
+    },
+    "rankHistory": {
+      "weeks": [
+        1
+      ],
+      "ranks": {
+        "HOSI": [
+          2
+        ],
+        "Sezar": [
+          3
+        ],
+        "Bayern": [
+          1
+        ],
+        "Yellow": [
+          4
+        ]
+      }
+    },
+    "rankChanges": [
+      {
+        "team": "Bayern",
+        "rank": 1,
+        "prevRank": null,
+        "delta": null
+      },
+      {
+        "team": "HOSI",
+        "rank": 2,
+        "prevRank": null,
+        "delta": null
+      },
+      {
+        "team": "Sezar",
+        "rank": 3,
+        "prevRank": null,
+        "delta": null
+      },
+      {
+        "team": "Yellow",
+        "rank": 4,
+        "prevRank": null,
+        "delta": null
+      }
+    ],
+    "issueTitle": "شروع طوفانی فصل نهم",
+    "coverSubtitle": "افتتاحیه پرگل بدون حضور نیفا ماهموز",
+    "standingsCommentary": "جدول فصل نهم با بردهای پرگل سه تیم مدعی شکل گرفت و همگی با سه امتیاز گام اول را محکم برداشتند. نیفا ماهموز هنوز بازی‌های خود را آغاز نکرده و در جایگاه چهارم منتظر ورود به زمین است.",
+    "matchReport": "هفته نخست فصل نهم لیگ HARFS با سه دیدار پرگل و جذاب پیگیری شد. در بازی اول، آذر نمایش خیره‌کننده‌ای ارائه داد و موفق شد با نتیجه قاطع ۵ بر ۱ از سد مس بگذرد. اما در نبرد دوم، افسی گیلاس در دیداری پر افت‌وخیز ۴ بر ۲ آذر را شکست داد تا برنده یک جابه‌جایی گل دیدنی باشد. در آخرین مسابقه هفته نیز مس خط دفاعی افسی گیلاس را هدف گرفت و با پیروزی ۴ بر ۱ شکست قبلی خود را جبران کرد تا سه بازی ابتدایی فصل با باران گل همراه شود.",
+    "cupReport": "",
+    "superCupReport": "",
+    "scheduleOutlook": "هفته دوم لیگ HARFS کاملاً تحت تأثیر نخستین حضور تیم نیفا ماهموز در فصل جدید خواهد بود. خانم نیفانی تیتاریتو و شاگردانش باید در سه نبرد متوالی به مصاف آذر، مس و افسی گیلاس بروند؛ برنامه‌ای فشرده که عیار نیفا ماهموز را در همین ابتدای راه می‌سنجد.\n\nآذر پس از یک برد سنگین و یک شکست پرگل به دنبال تثبیت جایگاه خود است و مس و افسی گیلاس نیز سعی دارند از تجربه بازی‌های هفته اول برای عبور از نیفا ماهموز استفاده کنند.",
+    "fixturePreviews": [
+      {
+        "home": "Yellow",
+        "away": "Bayern",
+        "take": "نخستین آزمون نیفا ماهموز در فصل جدید برابر خط حمله زهرآگین آذر."
+      },
+      {
+        "home": "HOSI",
+        "away": "Yellow",
+        "take": "تقابل خط دفاعی تازه نفس نیفا ماهموز با انگیزه بالای مس."
+      },
+      {
+        "home": "Yellow",
+        "away": "Sezar",
+        "take": "نبرد گیلاس‌ها با نیفا ماهموز در دیداری که سرعت بازی حرف اول را می‌زند."
+      }
+    ],
+    "lineupSuggestions": [
+      {
+        "team": "Bayern",
+        "formation": "4-3-3",
+        "idea": "حفظ نظم دفاعی در ضدحملات برای جلوگیری از تکرار گل‌های خورده."
+      },
+      {
+        "team": "HOSI",
+        "formation": "4-2-3-1",
+        "idea": "استفاده از دو هافبک دفاعی برای مهار بازی‌سازی حریفان در میانه زمین."
+      },
+      {
+        "team": "Sezar",
+        "formation": "4-1-4-1",
+        "idea": "افزایش تراکم در میانه میدان تا ساختار دفاعی شکننده هفته اول ترمیم شود."
+      },
+      {
+        "team": "Yellow",
+        "formation": "5-3-2",
+        "idea": "ارائه دفاع فشرده و چشم‌داشتن به ضربات ایستگاهی در نخستین هفته حضور."
+      }
+    ],
+    "playerSpotlights": [
+      {
+        "team": "Bayern",
+        "headline": "آتش‌بازی تهاجمی",
+        "note": "آذر در خط حمله بسیار برنده نشان داده اما نوسان دفاعی همچنان نقطه ضعف اصلی آنهاست."
+      },
+      {
+        "team": "HOSI",
+        "headline": "واکنش سریع به شکست",
+        "note": "مس پس از دریافت ۵ گل در بازی اول، بلافاصله در بازی دوم اقتدار دفاعی و هجومی خود را بازیافت."
+      },
+      {
+        "team": "Sezar",
+        "headline": "بازی‌های پر نوسان",
+        "note": "گیلاس‌ها در یک بازی ۴ گل می‌زنند و در بازی دیگر ۴ گل دریافت می‌کنند."
+      }
+    ],
+    "recommendations": [
+      "تمرکز روی پوشش مدافعان میانی در برابر ضدحملات سریع.",
+      "مدیریت انرژی بازیکنان در هفته‌های سه بازیه فشرده.",
+      "کاهش اشتباهات فردی در نیمه اول مسابقات."
+    ],
+    "titleRaceCommentary": "با توجه به برابری امتیازات در ابتدای راه، ثبات در نتایج هفته‌های آتی تعیین‌کننده مدعی اصلی جام خواهد بود.",
+    "recordsAndOddities": "دیدار افسی گیلاس و آذر با ۶ گل پرگل‌ترین نبرد هفته شد، در حالی که پیروزی ۵ بر ۱ آذر مقابل مس سنگین‌ترین اختلاف نتیجه را به ثبت رساند.",
+    "funnyClosing": "مدافعان لیگ این هفته طوری گل خوردند که انگار دروازه‌ها را با تخفیف ویژه به مهاجمان اجاره داده بودند!",
+    "interview": {
+      "team": "Sezar",
+      "intervieweeRole": "سرمربی",
+      "intervieweeName": "پپ گواردیولا",
+      "headline": "موفقیت اتفاقی نیست؛ کار سخت، پشتکار، یادگیری، فداکاری و بیش از همه عشق به کاری است که انجام می‌دهی.",
+      "scene": "پپ گواردیولا بعد از تمرین نوبت عصر روی صندلی سالن کنفرانس نشسته و با بطری آب بازی می‌کند.",
+      "qAndA": [
+        {
+          "question": "پیتر پرکار هستم از دیلی HARFS. آقای گواردیولا، پیروزی ۴-۲ برابر آذر و سپس شکست ۱-۴ مقابل مس در یک روز را چطور تحلیل می‌کنید؟",
+          "answer": "مقابل آذر ما ایده‌هایمان را در زمین پیاده کردیم، توپ را چرخاندیم و فضاها را پیدا کردیم. اما جلوی مس در انتقالات دفاعی کند بودیم و جریمه شدیم. فوتبال یعنی جزئیات.",
+          "stage": "بطری آب را روی میز می‌گذارد و عینک خود را تنظیم می‌کند"
+        },
+        {
+          "question": "آیا خط دفاعی افسی گیلاس در بازی دوم بیش از حد باز عمل نکرد؟",
+          "answer": "وقتی شما بالا بازی می‌کنید ریسک وجود دارد. ما کنترل ساختار را برای ۱۰ دقیقه از دست دادیم و حریف از آن استفاده کرد.",
+          "stage": "دست‌هایش را به نشانه توضیح تاکتیکی حرکت می‌دهد"
+        },
+        {
+          "question": "خوزه مورینیو هفته قبل گفته بود بعضی مربی‌ها فقط درباره مالکیت مقاله می‌نویسند. نظری ندارید؟",
+          "answer": "خوزه همیشه دوست دارد صحبت کند! برای او برد فقط نتیجه روی تابلو است، اما برای من کیفیت بازی اهمیت دارد. با این حال تبریک می‌گویم به تیمش که این هفته چهار گل به ما زد.",
+          "stage": "لبخند کوتاهی می‌زند و شانی بالا می‌اندازد"
+        },
+        {
+          "question": "هفته آینده باید به مصاف نیفا ماهموز بروید که اولین بازی‌های فصلش است. چقدر آماده‌اید؟",
+          "answer": "تیم خانم تیتاریتو همیشه منظم و با انضباط بازی می‌کند. باید صبور باشیم و توپ را به گردش درآوریم تا با مشکل مواجه نشویم.",
+          "stage": "به صندلی تکیه می‌دهد"
+        }
+      ],
+      "headlineBy": "پله",
+      "walkedOut": false,
+      "reporterName": "پیتر پرکار",
+      "v2": true,
+      "quoteId": "pele-success"
+    },
+    "tactics": {
+      "episodeId": "zidane-real",
+      "title": "رئال مادرید زیدان",
+      "intro": "زین‌الدین زیدان در دوره حضورش روی نیمکت رئال مادرید با ترکیب مدیریت رختکن و انعطاف‌پذیری تاکتیکی توانست رکوردهای تاریخی ثبت کند. نگاهی به مسیر افتخارات او نشان می‌دهد که چگونه تعادل میان ستاره‌ها و کنترل لحظات بزرگ به دست آمد.",
+      "article": "زین‌الدین زیدان در ژانویه ۲۰۱۶ پس از جدایی رافا بنیتس هدایت رئال مادرید را بر عهده گرفت. او که پیش‌تر مربی تیم کاستیا بود، سکان هدایت تیمی پرستاره را در دست گرفت و خیلی زود توانست فضایی آرام و پر از اعتمادبه‌نفس در رختکن ایجاد کند.\n\nدوران نخست حضور او با شاهکاری در لیگ قهرمانان اروپا همراه شد. رئال مادرید تحت هدایت زیدان در سال‌های ۲۰۱۶، ۲۰۱۷ و ۲۰۱۸ سه دوره پیاپی قهرمان اروپا شد؛ از پیروزی در ضربات پنالتی برابر اتلتیکو مادرید در میلان تا برد ۴-۱ مقابل یوونتوس در کاردیف و شکست ۳-۱ لیورپول در کیف. آنها نخستین تیمی شدند که در فرمت جدید لیگ قهرمانان از عنوان قهرمانی خود دفاع کرد.\n\nدر عرصه داخلی نیز زیدان موفق شد لالیگای فصل ۲۰۱۶-۲۰۱۷ را پس از پنج سال به مادرید بازگرداند و بعدتر در فصل ۲۰۱۹-۲۰۲۰ پس از وقفه ناشی از کرونا بار دیگر جام قهرمانی لالیگا را بالای سر برد. همچنین ثبت رکورد ۴۰ بازی بدون شکست که در ژانویه ۲۰۱۷ با باخت به سویا پایان یافت، از دیگر دستاوردهای درخشان او بود.\n\nاز نظر تاکتیکی، سیستم محبوب زیدان ۴-۳-۳ بود که با مثلث خط هابک کاسمیرو، کروس و مودریچ اجرا می‌شد و سه‌گانه هجومی موسوم به BBC (بنزما، بیل و رونالدو) در خط حمله قرار داشتند. او همچنین در برخی مسابقات مهم از سیستم ۴-۴-۲ لوزی با حضور ایسکو بهره می‌برد تا غافلگیری تاکتیکی ایجاد کند.\n\nنقطه قوت اصلی زیدان در مدیریت رختکن، چرخش مداوم بازیکنان و اتخاذ تصمیم‌های درست در لحظات حساس بود. تیم او به‌جای پرس شدید و پرفشار، روی کنترل جریان بازی و استفاده حداکثری از فرصت‌ها تمرکز داشت. زیدان در مه ۲۰۱۸ استعفا داد، در مارس ۲۰۱۹ برگشت و در نهایت در مه ۲۰۲۱ به‌طور قطعی از رئال جدا شد.",
+      "closing": "",
+      "nextTeaser": "هفتهٔ آینده دربارهٔ هانسی فلیک در بایرن و بارسلونا صحبت می‌کنیم."
+    }
+  },
+  {
     "issueNumber": 13,
     "issueDate": "2026-12-24",
     "generatedAt": "2026-12-24T19:19:09.383Z",
