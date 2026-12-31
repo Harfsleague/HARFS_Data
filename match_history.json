@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "home": "Sezar",
+    "away": "Bayern",
+    "score": "4-2",
+    "timestamp": "2026-12-31T19:20:30.286Z",
+    "fx": "r1m2",
+    "round": 1
+  },
+  {
+    "home": "HOSI",
+    "away": "Bayern",
+    "score": "1-5",
+    "timestamp": "2026-12-31T18:50:21.437Z",
+    "fx": "r1m1",
+    "round": 1
+  },
+  {
+    "home": "Sezar",
+    "away": "HOSI",
+    "score": "1-4",
+    "timestamp": "2026-12-31T18:19:52.396Z",
+    "fx": "r1m3",
+    "round": 1
+  }
+]
